@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Total Gas México | Conversión de Autos a Gas LP y GNC en CDMX</title>
+  <meta name="description" content="Conversión profesional de gasolina a Gas LP y GNC con inyección electrónica secuencial. Ahorra hasta 50% en combustible, equipos ATIKER, Easytech y AUTOMAX. Instalación en CDMX.">
+  <meta name="keywords" content="conversión a gas lp, conversión a gnc, kit de conversión vehicular, inyección electrónica secuencial, taller de gas lp cdmx, refacciones para gas lp, total gas mexico, autogas">
+  <meta property="og:title" content="Total Gas México | Conversión a Gas LP y GNC">
+  <meta property="og:description" content="Convierte tu auto a Gas LP o GNC y ahorra hasta 50% en combustible. Equipos, refacciones e instalación con garantía en CDMX.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader" aria-hidden="true">
+  <div class="ld-logo">
+    <img src="logo.png" alt="Total Gas México" class="ld-logo-img">
+  </div>
+  <div class="ld-progress">
+    <div class="ld-track"><div class="ld-fill"></div></div>
+    <p class="ld-note">Cargando</p>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="nav" role="navigation" aria-label="Menú principal">
+  <div class="nav-wrap">
+    <a href="#" class="logo" aria-label="Total Gas México">
+      <img src="logo.png" alt="Total Gas México" class="nav-logo-img">
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="#about">Nosotros</a></li>
+      <li><a href="#services">Servicios</a></li>
+      <li><a href="#products">Productos</a></li>
+      <li><a href="#why">Por qué Elegirnos</a></li>
+      <li><a href="#contact" class="nav-cta">Cotizar Ahora</a></li>
+    </ul>
+    <button class="hamburger" id="ham" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div id="mob" class="mob-menu" role="navigation" aria-label="Menú móvil">
+  <a href="#about">Nosotros</a>
+  <a href="#services">Servicios</a>
+  <a href="#products">Productos</a>
+  <a href="#why">Por qué Elegirnos</a>
+  <a href="#contact">Cotizar Ahora</a>
+</div>
+
+<main>
+
+<!-- HERO -->
+<section id="hero" aria-label="Encabezado principal">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-ov" aria-hidden="true"></div>
+  <canvas id="pcanvas" aria-hidden="true"></canvas>
+
+  <div class="hero-body">
+    <div class="wrap">
+      <p class="hero-eyebrow">Total Gas México · Conversión a Gas LP y GNC</p>
+      <h1 class="hero-h1">
+        <span class="h1-line"><span class="h1-inner">Convierte tu Auto a</span></span>
+        <span class="h1-line"><span class="h1-inner">Gas LP y Obtén</span></span>
+        <span class="h1-line h1-accent"><span class="h1-inner">Más <span class="accent-cycle" id="accentCycle">Rendimiento</span></span></span>
+      </h1>
+      <p class="hero-p">
+        Instalamos sistemas de inyección electrónica secuencial de última generación para convertir tu vehículo a Gas LP o GNC. Ahorra hasta 50% en combustible y recupera tu inversión en menos de 6 meses.
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">
+          Solicitar Cotización
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a href="#products" class="btn-secondary">Ver Equipos y Kits</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-stats" aria-label="Cifras clave">
+    <div class="wrap">
+      <div class="stats-row">
+        <div class="stat-col">
+          <span class="stat-val" data-hero-count="50" data-prefix="" data-suffix="%">0%</span>
+          <span class="stat-lbl">Ahorro en combustible</span>
+        </div>
+        <div class="stat-col">
+          <span class="stat-val" data-hero-count="200" data-prefix="+" data-suffix="">+0</span>
+          <span class="stat-lbl">Estaciones de gas en CDMX</span>
+        </div>
+        <div class="stat-col">
+          <span class="stat-val" data-hero-count="17" data-prefix="-" data-suffix="%">0%</span>
+          <span class="stat-lbl">Emisiones de CO₂</span>
+        </div>
+        <div class="stat-col">
+          <span class="stat-val" data-hero-count="6" data-prefix="" data-suffix="">0</span>
+          <span class="stat-lbl">Meses o menos de retorno</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-deco" aria-hidden="true">
+    <div class="hero-orb hero-orb--1"></div>
+    <div class="hero-orb hero-orb--2"></div>
+    <div class="hero-beam"></div>
+  </div>
+  <div class="hero-scroll-cue" aria-hidden="true">
+    <svg width="22" height="34" viewBox="0 0 22 34" fill="none">
+      <rect x="1" y="1" width="20" height="32" rx="10" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/>
+      <circle class="mouse-dot" cx="11" cy="9" r="3" fill="rgba(255,255,255,.55)"/>
+    </svg>
+    <span class="scroll-label">Scroll</span>
+  </div>
+  <div class="hero-badge" aria-hidden="true">
+    <span class="hb-dot"></span>
+    <span class="hb-text">Instalación con garantía</span>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<section id="trust" aria-label="Certificaciones">
+  <div class="wrap">
+    <div class="trust-row">
+      <p class="trust-label">Instalamos equipos de</p>
+      <div class="trust-chips">
+        <span class="trust-chip">ATIKER</span>
+        <span class="trust-chip">EASYTECH</span>
+        <span class="trust-chip">AUTOMAX</span>
+        <span class="trust-chip">SENSATA</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section bg-white">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-img-wrap rev from-l">
+        <div class="about-img-main">
+          <img
+            src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=800&q=80"
+            alt="Técnico especialista instalando un kit de conversión a Gas LP en un vehículo" loading="lazy">
+        </div>
+        <div class="about-accent">
+          <p class="a-num">50%</p>
+          <p class="a-lbl">de ahorro en combustible</p>
+        </div>
+      </div>
+      <div class="about-text rev">
+        <p class="eyebrow">Quiénes somos</p>
+        <h2 class="heading">Tu Aliado Experto en Conversión a Gas LP y GNC</h2>
+        <p>En Total Gas México somos especialistas en la conversión de vehículos de gasolina a Gas LP y GNC mediante sistemas de inyección electrónica secuencial de última generación. Instalamos, calibramos y damos mantenimiento a equipos para autos particulares, camionetas y flotillas.</p>
+        <p>Trabajamos con marcas reconocidas como ATIKER, Easytech y AUTOMAX para garantizar precisión en la dosificación de gas, mejor desempeño del motor y máxima seguridad en cada instalación, respaldados por asesoría técnica personalizada.</p>
+        <div class="about-stats">
+          <div class="a-stat">
+            <p class="a-stat-n" data-count="120" data-prefix="" data-suffix="x"></p>
+            <p class="a-stat-l">Menos partículas que el diésel</p>
+          </div>
+          <div class="a-stat">
+            <p class="a-stat-n" data-count="50" data-prefix="-" data-suffix="%"></p>
+            <p class="a-stat-l">Menos emisiones de NOx</p>
+          </div>
+          <div class="a-stat">
+            <p class="a-stat-n" data-count="2000" data-prefix="+" data-suffix=""></p>
+            <p class="a-stat-l">Estaciones de gas a nivel nacional</p>
+          </div>
+          <div class="a-stat">
+            <p class="a-stat-n" data-count="3" data-prefix="" data-suffix=""></p>
+            <p class="a-stat-l">Marcas de equipos certificados</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section bg-off">
+  <div class="wrap">
+    <div class="section-head section-head--center">
+      <p class="eyebrow">Lo que hacemos</p>
+      <h2 class="heading">Servicios Especializados en Gas Vehicular</h2>
+      <p class="sub">Del diagnóstico a la instalación, cubrimos cada etapa de tu conversión a Gas LP o GNC con tecnología de punta y respaldo técnico.</p>
+    </div>
+    <div class="svc-grid">
+
+      <div class="svc-card rev d1">
+        <span class="svc-num" aria-hidden="true">01</span>
+        <div class="svc-icon ic-blue">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1D6FB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+            <line x1="12" y1="22.08" x2="12" y2="12"/>
+          </svg>
+        </div>
+        <h3>Conversión a Gas LP y GNC</h3>
+        <p>Instalación de sistemas de inyección electrónica secuencial para autos, camionetas y flotillas, con kits ajustados a cada motor.</p>
+        <div class="svc-tags">
+          <span class="tag tag-b">Autos</span>
+          <span class="tag tag-b">SUVs</span>
+          <span class="tag tag-b">Flotillas</span>
+          <span class="tag tag-b">Alto rendimiento</span>
+        </div>
+      </div>
+
+      <div class="svc-card rev d2">
+        <span class="svc-num" aria-hidden="true">02</span>
+        <div class="svc-icon ic-green">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8432E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m12 14 4-4"/>
+            <path d="M3.34 19a10 10 0 1 1 17.32 0"/>
+          </svg>
+        </div>
+        <h3>Calibración y Mantenimiento</h3>
+        <p>Calibramos tu sistema autogas y actualizamos equipo y software para un desempeño óptimo, incluso en climas extremos.</p>
+        <div class="svc-tags">
+          <span class="tag tag-g">Calibración</span>
+          <span class="tag tag-g">Actualización de software</span>
+          <span class="tag tag-g">Clima extremo</span>
+        </div>
+      </div>
+
+      <div class="svc-card rev d3">
+        <span class="svc-num" aria-hidden="true">03</span>
+        <div class="svc-icon ic-slate">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#33475B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+        </div>
+        <h3>Asesoría y Soporte Técnico</h3>
+        <p>Te orientamos en la selección del kit ideal para tu vehículo, con diagnóstico previo y garantía en cada instalación.</p>
+        <div class="svc-tags">
+          <span class="tag">Asesoría</span>
+          <span class="tag">Diagnóstico</span>
+          <span class="tag">Garantía</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="section bg-white">
+  <div class="wrap">
+    <div class="prod-header">
+      <div>
+        <p class="eyebrow">Catálogo</p>
+        <h2 class="heading">Equipos y Refacciones para tu Conversión</h2>
+      </div>
+      <a href="#contact" class="btn-outline rev">Solicitar Cotización</a>
+    </div>
+    <div class="prod-grid">
+
+      <div class="prod-card rev d1">
+        <div class="p-icon ic-blue">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D6FB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9z"/>
+            <path d="M3 9V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4"/>
+            <line x1="12" y1="3" x2="12" y2="21"/>
+          </svg>
+        </div>
+        <h3>Kit de Conversión Completo</h3>
+        <p>Sistema integral listo para instalar, adaptado a tu motor.</p>
+        <span class="prod-pill">Conversión</span>
+      </div>
+
+      <div class="prod-card rev d2">
+        <div class="p-icon ic-green">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8432E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.07 4.93l-1.41 1.41M6.34 17.66l-1.41 1.41M2 12H4M20 12h2M17.66 17.66l1.41 1.41M4.93 4.93l1.41 1.41"/>
+          </svg>
+        </div>
+        <h3>Inyectores GLP Secuenciales</h3>
+        <p>Dosificación precisa de gas para máximo rendimiento.</p>
+        <span class="prod-pill">Inyección</span>
+      </div>
+
+      <div class="prod-card rev d3">
+        <div class="p-icon ic-slate">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#33475B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <h3>ECU de Gas</h3>
+        <p>Computadora dedicada que gestiona la inyección de gas.</p>
+        <span class="prod-pill">Electrónica</span>
+      </div>
+
+      <div class="prod-card rev d4">
+        <div class="p-icon ic-blue">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D6FB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <circle cx="12" cy="12" r="3"/>
+            <line x1="12" y1="2" x2="12" y2="6"/>
+            <line x1="12" y1="18" x2="12" y2="22"/>
+          </svg>
+        </div>
+        <h3>Reductor-Vaporizador</h3>
+        <p>Convierte el gas líquido a fase gaseosa antes de inyectarlo.</p>
+        <span class="prod-pill">Electrónica</span>
+      </div>
+
+      <div class="prod-card rev d1">
+        <div class="p-icon ic-green">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8432E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+          </svg>
+        </div>
+        <h3>Electroválvula</h3>
+        <p>Control seguro del flujo de gas hacia el motor.</p>
+        <span class="prod-pill">Seguridad</span>
+      </div>
+
+      <div class="prod-card rev d2">
+        <div class="p-icon ic-slate">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#33475B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>
+          </svg>
+        </div>
+        <h3>Conmutador Gasolina/Gas</h3>
+        <p>Cambia de combustible desde el tablero en un instante.</p>
+        <span class="prod-pill">Control</span>
+      </div>
+
+      <div class="prod-card rev d3">
+        <div class="p-icon ic-blue">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D6FB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+            <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+            <line x1="6" y1="1" x2="6" y2="4"/>
+            <line x1="10" y1="1" x2="10" y2="4"/>
+            <line x1="14" y1="1" x2="14" y2="4"/>
+          </svg>
+        </div>
+        <h3>Filtro de Gas</h3>
+        <p>Protege el sistema de impurezas para mayor durabilidad.</p>
+        <span class="prod-pill">Mantenimiento</span>
+      </div>
+
+      <div class="prod-card rev d4">
+        <div class="p-icon ic-green">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8432E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+          </svg>
+        </div>
+        <h3>Sensor de Presión (Sensata)</h3>
+        <p>Monitorea presión y temperatura del gas en tiempo real.</p>
+        <span class="prod-pill">Electrónica</span>
+      </div>
+
+      <div class="prod-card rev d1">
+        <div class="p-icon ic-slate">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#33475B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+        </div>
+        <h3>Tanque de Gas LP</h3>
+        <p>Almacenamiento certificado con la capacidad ideal para tu auto.</p>
+        <span class="prod-pill">Almacenamiento</span>
+      </div>
+
+      <div class="prod-card rev d2">
+        <div class="p-icon ic-blue">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D6FB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+          </svg>
+        </div>
+        <h3>Toma de Carga</h3>
+        <p>Punto de recarga rápido y hermético para tu tanque de gas.</p>
+        <span class="prod-pill">Almacenamiento</span>
+      </div>
+
+      <div class="prod-card rev d3">
+        <div class="p-icon ic-green">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8432E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+          </svg>
+        </div>
+        <h3>Tubo de Alimentación de Gas</h3>
+        <p>Conduce el gas del tanque al motor con máxima hermeticidad.</p>
+        <span class="prod-pill">Instalación</span>
+      </div>
+
+      <div class="prod-card rev d4">
+        <div class="p-icon ic-slate">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#33475B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <h3>Mangueras y Conexiones</h3>
+        <p>Componentes de alta presión para una instalación segura.</p>
+        <span class="prod-pill">Instalación</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY TOTAL GAS -->
+<section id="why" class="section bg-navy">
+  <div class="wrap">
+    <div class="why-grid">
+      <div class="why-img-wrap rev from-r">
+        <div class="why-img-main">
+          <img
+            src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=800&q=80"
+            alt="Especialista de Total Gas México realizando el mantenimiento de un sistema de inyección a gas" loading="lazy">
+        </div>
+        <div class="why-img-badge">
+          <p class="wib-n">-50%</p>
+          <p class="wib-l">Combustible más barato</p>
+        </div>
+      </div>
+      <div class="why-content rev">
+        <p class="eyebrow eyebrow--white">Por qué elegirnos</p>
+        <h2 class="heading heading--white">La Diferencia Total Gas</h2>
+        <p class="sub sub--white">Somos expertos en tecnología de inyección electrónica para conversión a gas, comprometidos con el ahorro de nuestros clientes y el cuidado del medio ambiente.</p>
+        <div class="benefit-list">
+          <div class="benefit">
+            <div class="ben-icon ben-icon-b">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5AACEC" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <polyline points="9 12 11 14 15 10"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Tecnología de Punta</h4>
+              <p>Sistemas de inyección electrónica secuencial ATIKER, Easytech y AUTOMAX para máxima precisión y desempeño del motor.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <div class="ben-icon ben-icon-g">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF9478" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Cobertura en CDMX y el País</h4>
+              <p>Más de 200 estaciones de Gas LP en la Zona Metropolitana y más de 2,000 a nivel nacional para recargar donde estés.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <div class="ben-icon ben-icon-b">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5AACEC" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Ahorro Real y Comprobable</h4>
+              <p>Ahorra hasta 50% en combustible con un retorno de inversión en menos de 6 meses.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <div class="ben-icon ben-icon-w">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.65)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Compromiso Ambiental</h4>
+              <p>Hasta 17% menos emisiones de CO₂, 50% menos NOx y 120 veces menos partículas que el diésel.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NUMBERS -->
+<section id="numbers">
+  <div class="wrap">
+    <div class="numbers-grid">
+      <div class="number-item rev d1">
+        <p class="num-v" data-count="50" data-prefix="" data-suffix="%"></p>
+        <p class="num-l">Ahorro en combustible</p>
+      </div>
+      <div class="number-item rev d2">
+        <p class="num-v" data-count="200" data-prefix="+" data-suffix=""></p>
+        <p class="num-l">Estaciones de gas en CDMX</p>
+      </div>
+      <div class="number-item rev d3">
+        <p class="num-v" data-count="6" data-prefix="" data-suffix=""></p>
+        <p class="num-l">Meses de retorno de inversión</p>
+      </div>
+      <div class="number-item rev d4">
+        <p class="num-v" data-count="3" data-prefix="" data-suffix=""></p>
+        <p class="num-l">Marcas de equipos certificados</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<section id="brands">
+  <div class="wrap">
+    <div class="brands-head rev">
+      <p class="eyebrow eyebrow--white">Equipos que Instalamos</p>
+      <h2 class="heading heading--white">Trabajamos con los Mejores</h2>
+      <p class="brands-sub">Instalamos equipo de las marcas más confiables del mercado internacional de conversión a gas vehicular.</p>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card rev d1">
+        <div class="brand-card-inner">
+          <span class="brand-word">ATIKER</span>
+        </div>
+      </div>
+      <div class="brand-card rev d2">
+        <div class="brand-card-inner">
+          <span class="brand-word">EASYTECH</span>
+        </div>
+      </div>
+      <div class="brand-card rev d3">
+        <div class="brand-card-inner">
+          <span class="brand-word">AUTOMAX</span>
+        </div>
+      </div>
+      <div class="brand-card rev d4">
+        <div class="brand-card-inner">
+          <span class="brand-word">SENSATA</span>
+        </div>
+      </div>
+    </div>
+    <p class="brands-note rev">Componentes homologados con garantía de fábrica</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section bg-off">
+  <div class="wrap">
+    <div class="contact-grid">
+
+      <div class="contact-info rev from-l">
+        <p class="eyebrow">Contáctenos</p>
+        <h2 class="heading">Solicita tu Conversión a Gas LP</h2>
+        <p class="sub" style="margin-bottom:36px">Nuestros asesores te ayudarán a elegir el kit ideal para tu vehículo y calcularán tu ahorro estimado sin compromiso.</p>
+        <div class="c-item">
+          <div class="c-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1D6FB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16.27z"/>
+            </svg>
+          </div>
+          <div>
+            <p class="c-label">Teléfono</p>
+            <p class="c-value"><a href="tel:+525639866471">+52 56 3986 6471</a></p>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1D6FB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div>
+            <p class="c-label">Correo</p>
+            <p class="c-value"><a href="mailto:ventas@totalgas-mexico.com.mx">ventas@totalgas-mexico.com.mx</a></p>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1D6FB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div>
+            <p class="c-label">Ubicación</p>
+            <p class="c-value">Calle Río Frío No. 20, Col. Magdalena Mixhuca, Venustiano Carranza, CDMX</p>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1D6FB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <div>
+            <p class="c-label">Horario de atención</p>
+            <p class="c-value">Lunes a Viernes: 9:00 – 18:00<br>Sábado: 9:00 – 14:00</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="rev">
+        <div class="form-wrap">
+          <h3>Solicitar Cotización</h3>
+          <p class="form-sub">Te respondemos en menos de 24 horas hábiles.</p>
+          <form id="cForm" novalidate>
+            <div class="frow">
+              <div class="fg">
+                <label class="fl" for="fn">Nombre completo *</label>
+                <input class="fi" type="text" id="fn" name="nombre" placeholder="Tu nombre completo" required autocomplete="name">
+              </div>
+              <div class="fg">
+                <label class="fl" for="fe">Empresa / Flotilla</label>
+                <input class="fi" type="text" id="fe" name="empresa" placeholder="Si aplica" autocomplete="organization">
+              </div>
+            </div>
+            <div class="frow">
+              <div class="fg">
+                <label class="fl" for="ft">Teléfono *</label>
+                <input class="fi" type="tel" id="ft" name="telefono" placeholder="+52 55 0000 0000" required autocomplete="tel">
+              </div>
+              <div class="fg">
+                <label class="fl" for="fem">Correo electrónico</label>
+                <input class="fi" type="email" id="fem" name="email" placeholder="correo@ejemplo.com" autocomplete="email">
+              </div>
+            </div>
+            <div class="fg">
+              <label class="fl" for="fs">Tipo de servicio *</label>
+              <select class="fi" id="fs" name="tipo" required>
+                <option value="">Selecciona el tipo de servicio</option>
+                <option value="Conversión - Auto particular">Conversión — Auto particular</option>
+                <option value="Conversión - Camioneta / SUV">Conversión — Camioneta / SUV</option>
+                <option value="Conversión - Flotilla vehicular">Conversión — Flotilla vehicular</option>
+                <option value="Calibración / Mantenimiento">Calibración / Mantenimiento</option>
+                <option value="Otro">Otro</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label class="fl" for="fm">Descripción del proyecto *</label>
+              <textarea class="fi" id="fm" name="mensaje" rows="4" placeholder="Cuéntanos la marca, modelo y año de tu vehículo, y qué te gustaría cotizar..." required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+              Enviar por WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">
+          <div class="logo-drops" aria-hidden="true">
+            <span class="d-b"></span>
+            <span class="d-g"></span>
+            <span class="d-s"></span>
+          </div>
+          <div class="logo-word">TOTAL GAS <em>MÉXICO</em></div>
+        </div>
+        <p class="foot-desc">Especialistas en conversión de vehículos a Gas LP y GNC. Ahorra hasta 50% en combustible con equipos de inyección electrónica secuencial de la más alta calidad.</p>
+      </div>
+      <div>
+        <p class="foot-col-title">Servicios</p>
+        <ul class="foot-links">
+          <li><a href="#services">Conversión a Gas LP y GNC</a></li>
+          <li><a href="#services">Calibración y Mantenimiento</a></li>
+          <li><a href="#services">Asesoría Técnica</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-col-title">Productos</p>
+        <ul class="foot-links">
+          <li><a href="#products">Kits de Conversión</a></li>
+          <li><a href="#products">Inyectores y ECU</a></li>
+          <li><a href="#products">Tanques y Accesorios</a></li>
+          <li><a href="#products">Ver catálogo completo</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-col-title">Contacto</p>
+        <ul class="foot-links">
+          <li><a href="tel:+525639866471">+52 56 3986 6471</a></li>
+          <li><a href="mailto:ventas@totalgas-mexico.com.mx">ventas@totalgas-mexico.com.mx</a></li>
+          <li><a href="#contact">Cotizar Ahora</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 <span>Total Gas México</span>. Todos los derechos reservados.</p>
+      <p>Ciudad de México, México</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<div class="wa-float">
+  <span class="wa-tip">Escríbenos por WhatsApp</span>
+  <a href="https://wa.me/525639866471"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="wa-btn"
+     aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+      <path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
